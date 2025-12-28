@@ -1,10 +1,10 @@
 {
   "expo": {
-    "name": "close-friend-mm",
+    "name": "Close Friend MM",
     "slug": "close-friend-mm",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
+    "icon": "./assets/images/cfmlogo.png",
     "scheme": "closefriendmm",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
@@ -23,7 +23,7 @@
     },
     "web": {
       "output": "static",
-      "favicon": "./assets/images/favicon.png"
+      "favicon": "./assets/images/cfmlogo.png"
     },
     "plugins": [
       "expo-router",
