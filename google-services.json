@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "722079822524",
+    "project_id": "sendemailverification-dd58c",
+    "storage_bucket": "sendemailverification-dd58c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:722079822524:android:7d76653f5ae686a833d6b9",
+        "android_client_info": {
+          "package_name": "com.closefriendmm.pushnotifications"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJpUhIpLC80R2cSRLtYvZZdhEi0H_FreM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

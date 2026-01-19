@@ -51,3 +51,11 @@ Join our community of developers creating universal apps.
 
 npm run reset-project
 npx expo install react-native-webview
+
+npm install expo-notifications expo-device expo-constants
+npx expo start --go
+
+npm install expo-status-bar
+eas build -p android --profile preview
+
+npx expo start --go
